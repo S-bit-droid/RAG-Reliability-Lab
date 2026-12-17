@@ -1,0 +1,12 @@
+torch #for generator and tensor operations
+transformers>=4.51.0 #for qwen and tokenizer
+sentence-transformers #for embedding models
+datasets 
+faiss-cpu
+accelarate
+numpy
+pandas
+matplotlib
+seaborn
+pyyaml
+pytest

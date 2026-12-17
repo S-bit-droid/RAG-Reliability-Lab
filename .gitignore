@@ -1,0 +1,19 @@
+#Files that can be automatically generated/downloaded and arent needed on github
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache
+.ipynb_checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+.cache/
+
+#Files with private information:
+.env
+.env.*
+kaggle.json #private kaggle info
+
+#Local vscode settings
+.vscode/
