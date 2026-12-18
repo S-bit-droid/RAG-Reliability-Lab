@@ -15,7 +15,7 @@
 # config is now a dictionary. the values can be accessed as: model=SentenceTransformer(config["embedding_model"])
 
 seed: 42
-dataset: squad_v2
+dataset: rajpurkar/squad_v2
 answerable_samples: 1000
 unanswerable_samples: 300
 embedding_model: sentence-transformers/all-MiniLM-L6-v2
@@ -24,10 +24,10 @@ comparison_embedding_model: BAAI/bge-small-en-v1.5
 comparison_query_prefix: "Represent this sentence for searching relevant passages: "
 generator_model: Qwen/Qwen3-4B-Instruct-2507
 fallback_generator_model: Qwen/Qwen2.5-1.5B-Instruct
-torch_dtype: float_16  #model weights will be loaded using fp16
+torch_dtype: float16  #model weights will be loaded using fp16
 quantization: none
 batch_size: 1  #how many input samples are processed by the model at once. 1 means 1 question at a time. for 1000 questions and batch_size=25, there will be 40 batches
-transformer_min_version: 4.51.0
+transformers_min_version: 4.51.0
 top_k: 5
 temperature: 0
 max_new_tokens: 96  #limits the generated output to 96 tokens

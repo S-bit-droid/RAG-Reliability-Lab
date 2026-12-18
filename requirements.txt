@@ -3,7 +3,7 @@ transformers>=4.51.0 #for qwen and tokenizer
 sentence-transformers #for embedding models
 datasets 
 faiss-cpu
-accelarate
+accelerate
 numpy
 pandas
 matplotlib
